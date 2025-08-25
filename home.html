@@ -26,53 +26,56 @@
      <!-- discription -->
       <div class="max-w-[450px] mx-auto bg-white py-[26px] px-[18px]">
         <div>
-            <h1>🔥<span class="font-bold text-2xl leading-7 text-[#080808]"> Welcome to Payooo!</span></h1>
+            <h1 class="flex items-center">🔥<span class="font-bold text-2xl leading-7 text-[#080808]"> Welcome to Payooo!</span></h1>
             <p class="text-[16px] leading-[26px] text-[#08080880] mt-3 mb-6">
              Enjoy easy and convenient financial services with us. Cashout charge is low and 
             </p>
         </div>
         <!-- discription card -->
         <div class="grid grid-cols-3 gap-4">
-            <div class="max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer" id="add-money-btn">
+            
+          <div class="formbtn max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer" id="add-money-btn" >
                 <img src="assets/wallet1.png" alt="wallet1" class="mb-2">
                 <div>
                     <p class="text-[14px] text-[#080808b3]">Add Money</p>
                 </div>
             </div>
-             <div class="max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer" id="cash-out-btn">
+             
+                <div class="formbtn max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer" id="cash-out-btn" >
                 <img src="assets/send1.png" alt="Cashout" class="mb-2">
                 <div>
                     <p class="text-[14px] text-[#080808b3]">Cashout</p>
                 </div>
             </div>
-             <div class="max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2 cursor-pointer" id="transfer-btn">
+             
+             <div class="formbtn max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5  cursor-pointer" id="transfer-btn" >
                 <img src="assets/money1.png" alt="trasfer" class="mb-2">
                 <div>
                     <p class="text-[14px] text-[#080808b3] w-full">Transfer Money</p>
                 </div>
             </div>
-             <div class="max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer " id="bonus-coupon-btn">
+             <div class="formbtn max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer " id="bonus-coupon-btn" >
                 <img src="assets/bonus1.png" alt="get-bonus" class="mb-2">
                 <div>
                     <p class="text-[14px] text-[#080808b3]">Get Bonus</p>
                 </div>
             </div>
-             <div class="max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer" id="pay-btn">
+             <div class="formbtn max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer" id="pay-btn" >
                 <img src="assets/purse1.png" alt="pay-bill" class="mb-2">
                 <div>
                     <p class="text-[14px] text-[#080808b3]">Pay Bill</p>
                 </div>
             </div>
-             <div class="max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer">
+             <div class="formbtn max-w-[120px] min-h-[80px] border-1 border-[#0808081a] rounded-xl flex flex-col justify-center items-center py-5 px-2.5 cursor-pointer" id="transaction-btn" >
                 <img src="assets/transaction1.png" alt="transaction" class="mb-2">
                 <div>
                     <p class="text-[14px] text-[#080808b3]">Transactions</p>
                 </div>
             </div>
         </div>
-     </div>
+       </div>
       <!-- Add monye section -->
-       <div class="max-w-[450px] mx-auto min-h-[580px] mt-[30px] " id="add-money-section">
+       <div class="form max-w-[450px] mx-auto min-h-[580px] mt-[30px] " id="add-money-section" style="display:none;>
         <h1 class="font-semibold text-[18px] text-[#080808e6]">Add Money</h1>
         <div class="mx-6">
             
@@ -102,7 +105,7 @@
        </div>
 
        <!-- cashout  -->
-         <div class="max-w-[450px] mx-auto min-h-[500px] mt-[30px] " style="display:none ;" id="cash-section">
+         <div class="form max-w-[450px] mx-auto min-h-[500px] mt-[30px] " style="display:none ;" id="cash-section">
         <h1 class="font-semibold text-[18px] text-[#080808e6]">Cash Out</h1>
         <div class="mx-6">
             
@@ -123,7 +126,7 @@
         </div>
        </div>
        <!-- transfer money -->
-         <div class="max-w-[450px] mx-auto min-h-[500px] mt-[30px] " style="display: none;" id="transfer-section">
+         <div class="form max-w-[450px] mx-auto min-h-[500px] mt-[30px] " style="display:none;" id="transfer-section">
         <h1 class="font-semibold text-[18px] text-[#080808e6]">Transfer Money</h1>
         <div class="mx-6">
             
@@ -144,7 +147,7 @@
         </div>
        </div>
        <!-- Get Bonus -->
-          <div class="max-w-[450px] mx-auto min-h-[500px] mt-[30px] " style="display:none ;" id="bonus-section">
+          <div class="form max-w-[450px] mx-auto min-h-[500px] mt-[30px] " style="display:none ;" id="bonus-section">
         <h1 class="font-semibold text-[18px] text-[#080808e6]">Get Bonus</h1>
         <div class="mx-6">
             
@@ -160,7 +163,7 @@
 
         </div>
         <!-- pay bill -->
-           <div class="max-w-[450px] mx-auto min-h-[580px] mt-[30px] " id="pay-section" style="display:none;">
+           <div class="form max-w-[450px] mx-auto min-h-[580px] mt-[30px] " id="pay-section" style="display:none;">
         <h1 class="font-semibold text-[18px] text-[#080808e6]">Pay Bill</h1>
         <div class="mx-6">
             
@@ -189,7 +192,32 @@
 
         </div>
        </div>
-       </div>
-      <script src="home.js"></script>
+
+       <!-- transitions -->
+         <div class="form max-w-[450px] mx-auto min-h-[500px] mt-[30px] "  id="transitions-section">
+          <div class="flex justify-between items-center">
+             <h1 class="font-semibold text-[18px] text-[#080808e6]" >Transactions</h1>
+             <p class="text-[14px] text-[#08080880]">View All</p>
+          </div>
+        <div id="transaction-container">
+            <div class="max-w-[400px] mx-auto my-3 flex justify-between items-center bg-white py-[13px] px-[16px] rounded-2xl">
+            <div class="flex items-center gap-4 ">
+                <img src="assets/wallet1.png" alt="" class="bg-[#F4F5F7] p-3 rounded-full ">
+                <div>
+                    <h1 class=" font-semibold text-[#080808b3] text-[16px]">Electricity Bill</h1>
+                    <p class="text-[#080808b3] text-[12px]">Today 01:44 AM</p>
+                </div>
+            </div>
+            <div>
+                <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+          </div>
+       
+        </div>
+         </div>
+       
+      <script src="home.js">
+
+      </script>
 </body>
 </html>
